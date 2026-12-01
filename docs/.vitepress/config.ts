@@ -95,10 +95,10 @@ export default defineConfig({
 							text: "Assertions",
 							link: "/textbook/1-construction-basics/assertions/",
 						},
-						{
-							text: "REST Architecture",
-							link: "/textbook/1-construction-basics/rest/",
-						},
+						// {
+						// 	text: "REST Architecture",
+						// 	link: "/textbook/1-construction-basics/rest/",
+						// },
 					],
 				},
 				{
@@ -150,9 +150,13 @@ export default defineConfig({
 							link: "/textbook/3-software-design/versioning/",
 						},
 						{ text: "APIs", link: "/textbook/3-software-design/apis/" },
+						// {
+						// 	text: "Testing Pyramid",
+						// 	link: "/textbook/3-software-design/testing-pyramid/",
+						// },
 						{
-							text: "Testing Pyramid",
-							link: "/textbook/3-software-design/testing-pyramid/",
+							text: "REST Architecture",
+							link: "/textbook/3-software-design/rest/",
 						},
 					],
 				},
