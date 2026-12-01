@@ -173,6 +173,10 @@ export default defineConfig({
 							text: "Requirements and Specifications",
 							link: "/textbook/4-modelling/specifications",
 						},
+						{
+							text: "Process",
+							link: "/textbook/4-modelling/process",
+						},
 					],
 				},
 			],
