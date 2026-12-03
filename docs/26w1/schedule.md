@@ -34,7 +34,7 @@ Dates and topics subject to change!
 | 10 | Nov 10, 12 | [Scenarios](/textbook/4-modelling/scenarios/)  | *(no Tuesday class)* · <a href="/310/26w1/lectures/10b-scenarios.pdf" target="_blank">Modelling: Scenarios</a>  | Lab 8 — Check-in #3, requirements & constraints *(Nov 13–19)* | — |
 | 11 | Nov 17, 19 | [Data Modelling](/textbook/4-modelling/data-models/) | <a href="/310/26w1/lectures/11a-data-specs.pdf" target="_blank">Modelling: Data</a> · <a href="/310/26w1/lectures/11b-specs.pdf" target="_blank">Specification Validation</a> | Lab 9 — Check-in #4, specification *(Nov 20–26)* | — |
 | 12 | Nov 24, 26 | [Requirements](/textbook/4-modelling/specifications/) | <a href="/310/26w1/lectures/12a-non-func-reqs.pdf" target="_blank">Non-Functional Requirements</a> · <a href="/310/26w1/lectures/12b-arch.pdf" target="_blank">Architecture</a> | D4 Viva **NOTE: this lab block starts on Monday!** *(Nov 30–Dec 4)* | **D4** Fri Nov 27 |
-| 13 | Dec 1, 3 | [Process](/textbook/4-modelling/process/) | <a href="/310/26w1/lectures/13a-collaboration-process.pdf" target="_blank">Modern Software Collaboration & AI</a> · Course & Finals Review | — | — |
+| 13 | Dec 1, 3 | [Process](/textbook/4-modelling/process/) | <a href="/310/26w1/lectures/13a-collaboration-process.pdf" target="_blank">Modern Software Collaboration & AI</a> · <a href="/310/26w1/lectures/13b-synthesis.pdf" target="_blank">Course & Finals Review</a> | — | — |
 
 ⚠ **Labs are cancelled on Wednesday September 30th and Monday October 12th.** You may attend any other lab section if your section is cancelled. Lab assignments are still due by your next regularly scheduled lab.
 
