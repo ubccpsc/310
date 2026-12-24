@@ -29,7 +29,7 @@ Since these are relatively common operations, JavaScript has a thread pool that 
 TODO: EXAMPLE
 --->
 
-[Philip Roberts](https://www.youtube.com/watch?v=8aGhZQkoFbQ) has created a great video for understanding the event loop. He also developed a cool [tool](http://latentflip.com/loupe/) for visualizing how the event loop works.
+[Philip Roberts](https://www.youtube.com/watch?v=8aGhZQkoFbQ) has created a great video for understanding the event loop. He also developed a cool [tool](http://latentflip.com/loupe/) for visualizing how the event loop works. That tool has a single callback queue. [This one](https://frontendatlas.com/javascript/trivia/js-event-loop) also shows the microtask queue, so you can see why promise callbacks run before timers.
 
 ::: tip
 The [Async Cookbook](https://github.com/ubccpsc/310/blob/main/resources/readings/cookbooks/async.md) contains many code-forward examples demonstrating how to call and test asynchronous methods using callbacks, promises, and async/await.
@@ -125,7 +125,7 @@ fs.readdir(source)
 
 Promises can only have three states, _pending_ before it is done its task, _fulfilled_ if the task has completed successfully, and _rejected_ if the task has completed erroneously.
 Promises can only transition to _fulfilled_ or _rejected_ once and cannot change between _fulfilled_ and _rejected_; this process is called _settling_.
-[HTML5Rocks](http://www.html5rocks.com/en/tutorials/es6/promises/) has an extremely thorough walkthrough of promises where you can see how many of its features are used in practice.
+[web.dev](https://web.dev/articles/promises) has an extremely thorough walkthrough of promises where you can see how many of its features are used in practice.
 
 [//]: # '<img src="./figures/promise-states.png" width="512px" alt="promise states">'
 
@@ -174,9 +174,9 @@ TODO async/await
 
 - [Mozilla](https://developer.mozilla.org/en/docs/Web/JavaScript/EventLoop) event loop overview.
 
-- Article about the event loop with [more examples](http://altitudelabs.com/blog/what-is-the-javascript-event-loop/).
+- Article about the event loop with [more examples](https://web.archive.org/web/20200804191618/http://altitudelabs.com/blog/what-is-the-javascript-event-loop/).
 
-- Article about the event loop that includes some detail about [closures](http://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/).
+- Article about the event loop that includes some detail about [closures](https://web.archive.org/web/20200415032412/https://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/).
 
 - A collection of promise use cases can be found [here](http://exploringjs.com/es6/ch_promises.html) and [further examples](https://www.promisejs.org/patterns/).
 
